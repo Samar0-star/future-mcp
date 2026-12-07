@@ -1,0 +1,1166 @@
+{
+  "node_tables": {
+    "RoadmapTopic": {
+      "count": 207,
+      "status": "RICH",
+      "sample": [
+        {
+          "_id": {
+            "offset": 0,
+            "table": 16
+          },
+          "_label": "RoadmapTopic",
+          "id": "eng-01",
+          "name": "Calculus: Derivatives, Integrals, ODEs, Laplace",
+          "domain": "General",
+          "phase": "P1",
+          "row": 1,
+          "focus_level": 0.9,
+          "hands_on": false,
+          "status": "untouched",
+          "last_touched": "never",
+          "confidence": 0,
+          "deliverable_required": true,
+          "time_estimate": "2 weeks",
+          "key_concepts": "[\"derivatives\", \"integrals\", \"ODEs\", \"Laplace transforms\", \"vector calculus\", \"gradient\", \"divergence\", \"curl\", \"Green's/Stokes' theorem\", \"Runge-Kutta RK4\", \"stiff solvers\"]"
+        },
+        {
+          "_id": {
+            "offset": 1,
+            "table": 16
+          },
+          "_label": "RoadmapTopic",
+          "id": "eng-02",
+          "name": "Linear Algebra + Numerical Methods",
+          "domain": "General",
+          "phase": "P1",
+          "row": 2,
+          "focus_level": 0.85,
+          "hands_on": false,
+          "status": "untouched",
+          "last_touched": "never",
+          "confidence": 0,
+          "deliverable_required": true,
+          "time_estimate": "1 week",
+          "key_concepts": "[\"matrices\", \"eigenvalues\", \"eigenvectors\", \"state-space\", \"Newton-Raphson\", \"SVD\", \"condition number\", \"ill-conditioned inversion\", \"Python/NumPy\"]"
+        }
+      ]
+    },
+    "Skill": {
+      "count": 10,
+      "status": "SPARSE",
+      "sample": [
+        {
+          "_id": {
+            "offset": 0,
+            "table": 17
+          },
+          "_label": "Skill",
+          "id": "skill_embedded",
+          "name": "Embedded C/C++ & RTOS",
+          "category": "Engineering",
+          "level": "Advanced",
+          "description": "STM32, FreeRTOS, CAN bus, sensor drivers"
+        },
+        {
+          "_id": {
+            "offset": 1,
+            "table": 17
+          },
+          "_label": "Skill",
+          "id": "skill_robotics",
+          "name": "Robotics & Spatial AI",
+          "category": "Engineering",
+          "level": "Advanced",
+          "description": "ROS2, Nav2, TF2, Kinematics & Dynamics, Sensor Fusion"
+        }
+      ]
+    },
+    "StudySession": {
+      "count": 11,
+      "status": "RICH",
+      "sample": [
+        {
+          "_id": {
+            "offset": 0,
+            "table": 18
+          },
+          "_label": "StudySession",
+          "id": "sess_p1_01",
+          "date": "2026-08-21",
+          "domain": "Engineering",
+          "topics_covered": "eng-01",
+          "hours_planned": 4.0,
+          "hours_actual": 3.8,
+          "deliverables_status": "COMPLETED",
+          "open_questions": "Thermal boundaries",
+          "notes": "Rigorous mastery of foundation session 1"
+        },
+        {
+          "_id": {
+            "offset": 1,
+            "table": 18
+          },
+          "_label": "StudySession",
+          "id": "sess_p1_02",
+          "date": "2026-08-22",
+          "domain": "Engineering",
+          "topics_covered": "eng-02",
+          "hours_planned": 4.0,
+          "hours_actual": 3.8,
+          "deliverables_status": "COMPLETED",
+          "open_questions": "Thermal boundaries",
+          "notes": "Rigorous mastery of foundation session 2"
+        }
+      ]
+    },
+    "Technology": {
+      "count": 416,
+      "status": "RICH",
+      "sample": [
+        {
+          "_id": {
+            "offset": 0,
+            "table": 7
+          },
+          "_label": "Technology",
+          "id": "tech_1",
+          "name": "Photonic Interconnects",
+          "domain": "AI",
+          "trl": 4,
+          "description": "Light chips",
+          "physical_bottleneck": "Yield",
+          "capital_bottleneck": "Fab cost",
+          "when_mature": "2029",
+          "who_owns_it": "Intel",
+          "opportunity_gap": "Space hardware",
+          "asi_acceleration": "Extreme"
+        },
+        {
+          "_id": {
+            "offset": 1,
+            "table": 7
+          },
+          "_label": "Technology",
+          "id": "tech_2",
+          "name": "SMRs",
+          "domain": "Energy",
+          "trl": 6,
+          "description": "Small reactors",
+          "physical_bottleneck": "Uranium",
+          "capital_bottleneck": "Regulatory",
+          "when_mature": "2030",
+          "who_owns_it": "Oklo",
+          "opportunity_gap": "Datacenters",
+          "asi_acceleration": "High"
+        }
+      ]
+    },
+    "MonopolyVector": {
+      "count": 8,
+      "status": "SPARSE",
+      "sample": [
+        {
+          "_id": {
+            "offset": 0,
+            "table": 8
+          },
+          "_label": "MonopolyVector",
+          "id": "vec_1",
+          "name": "Energy Infrastructure",
+          "description": "Powering ASI",
+          "why_scarce": "Physics limits",
+          "market_size_2035": "$10T",
+          "who_to_beat": "Utilities",
+          "entry_strategy": "Niche thermal",
+          "chokepoint": "Thermodynamic heat flux dissipation > 1000 W/cm2",
+          "build_sequence": "IP -> Partners -> Scale"
+        },
+        {
+          "_id": {
+            "offset": 1,
+            "table": 8
+          },
+          "_label": "MonopolyVector",
+          "id": "vec_2",
+          "name": "Robotic Infrastructure",
+          "description": "Maintaining 50M robots",
+          "why_scarce": "Hardware decay",
+          "market_size_2035": "$5T",
+          "who_to_beat": "Tesla",
+          "entry_strategy": "Battery swaps",
+          "chokepoint": "Proprietary planetary screw re-whirling and dynamic calibration benches",
+          "build_sequence": "Analytics -> Network -> OS"
+        }
+      ]
+    },
+    "Monopoly": {
+      "count": 15,
+      "status": "RICH",
+      "sample": [
+        {
+          "_id": {
+            "offset": 0,
+            "table": 66
+          },
+          "_label": "Monopoly",
+          "name": "Photonic Interconnects"
+        },
+        {
+          "_id": {
+            "offset": 1,
+            "table": 66
+          },
+          "_label": "Monopoly",
+          "name": "Robotic Core Exchange MRO"
+        }
+      ]
+    },
+    "Constraint": {
+      "count": 41,
+      "status": "RICH",
+      "sample": [
+        {
+          "_id": {
+            "offset": 0,
+            "table": 67
+          },
+          "_label": "Constraint",
+          "name": "123 GW Energy Wall",
+          "domain": "Thermodynamics"
+        },
+        {
+          "_id": {
+            "offset": 1,
+            "table": 67
+          },
+          "_label": "Constraint",
+          "name": "Von Neumann Bottleneck",
+          "domain": "Hardware"
+        }
+      ]
+    },
+    "PhysicsConstraint": {
+      "count": 304,
+      "status": "RICH",
+      "sample": [
+        {
+          "_id": {
+            "offset": 0,
+            "table": 12
+          },
+          "_label": "PhysicsConstraint",
+          "id": "phys_quantum_tunneling_sub2nm",
+          "constraint_name": "Quantum Mechanical Sub-Threshold Tunneling Leakage",
+          "domain": "Semiconductors & Compute Fabric",
+          "law": "Heisenberg Uncertainty Principle & Quantum Wavefunction Penetration (WKB Approximation)",
+          "current_limit": "At physical gate dielectric thicknesses below 1.2nm and channel lengths <10nm, direct drain-to-source and gate electron tunneling creates unacceptable static power leakage (>100 W/cm\u00b2 passive draw).",
+          "theoretical_limit": "Fundamental electron de Broglie wavelength in silicon (~1.0 nm). Below this feature size, silicon atoms cannot sustain a controllable energy bandgap.",
+          "gap_opportunity": "Transition from silicon to 2D transition metal dichalcogenide (TMD) monolayers (MoS2, WSe2) with ultra-thin atomic profiles and high effective electron masses."
+        },
+        {
+          "_id": {
+            "offset": 1,
+            "table": 12
+          },
+          "_label": "PhysicsConstraint",
+          "id": "phys_copper_rc_delay_wall",
+          "constraint_name": "Nanoscale Copper Resistivity Wall and RC Propagation Delay",
+          "domain": "Semiconductors & Compute Fabric",
+          "law": "Fuchs-Sondheimer and Mayadas-Shatzkes Electron Surface and Grain-Boundary Scattering",
+          "current_limit": "When copper interconnect wire cross-sections drop below 15nm (the electron mean free path of 39nm in Cu), electrical resistivity spikes by >500%, causing severe RC interconnect latency delays.",
+          "theoretical_limit": "Ballistic conduction limit in 1D carbon nanotubes or graphene nanoribbons; speed of light in dielectric medium (c / sqrt(epsilon_r)).",
+          "gap_opportunity": "Adoption of alternative metals (Ruthenium, Cobalt, Molybdenum) with shorter electron mean free paths, followed by co-packaged optical interconnects (CPO)."
+        }
+      ]
+    },
+    "Idea": {
+      "count": 329,
+      "status": "RICH",
+      "sample": [
+        {
+          "_id": {
+            "offset": 0,
+            "table": 0
+          },
+          "_label": "Idea",
+          "id": "idea_cfet_pdk_automation",
+          "title": "Automated 3D CFET Standard Cell Synthesis Engine",
+          "domain": "dom_semiconductors",
+          "description": "AI-driven EDA tool generating optimal 3D CFET standard cell layouts with integrated backside power rails and thermal vias.",
+          "stage": "Proof of Concept",
+          "first_principles_basis": "Reduces standard cell layout parasitics by solving multi-objective 3D routing graphs.",
+          "assumptions": "[\"CFET design rules stabilize across foundries by 2029\"]",
+          "kill_conditions": "[\"Foundries delay CFET commercialization past 2035\"]",
+          "physical_bottleneck": "Heat dissipation from vertically stacked tiers during 1,000A transient spikes.",
+          "infrastructure_layer": "Electronic Design Automation (EDA) Software",
+          "asi_survival_score": 0.88,
+          "capital_required": "$15M",
+          "timeline_to_revenue": "36 months",
+          "moat_type": "Proprietary geometric graph-neural-network routing algorithms",
+          "created_at": "2026-09"
+        },
+        {
+          "_id": {
+            "offset": 1,
+            "table": 0
+          },
+          "_label": "Idea",
+          "id": "idea_closed_loop_supercritical_egs",
+          "title": "Supercritical CO2 Closed-Loop Subsurface Heat Harvester",
+          "domain": "dom_geothermal",
+          "description": "Closed-loop well system circulating supercritical CO2 as working fluid to exploit thermo-siphon buoyancy effects without water loss.",
+          "stage": "Design Prototype",
+          "first_principles_basis": "sCO2 has 4x higher expansion coefficient than water, eliminating downhole circulation pumps.",
+          "assumptions": "[\"Subsurface rock temperatures exceed 300C at 6km depth\"]",
+          "kill_conditions": "[\"sCO2 casing corrosion rates exceed 0.5 mm/year\"]",
+          "physical_bottleneck": "Deep casing string metallurgy under supercritical carbonic acid conditions.",
+          "infrastructure_layer": "Thermodynamic Power Generation",
+          "asi_survival_score": 0.86,
+          "capital_required": "M",
+          "timeline_to_revenue": "48 months",
+          "moat_type": "Thermosiphon fluid dynamics IP and downhole heat exchanger patents",
+          "created_at": "2026-09"
+        }
+      ]
+    },
+    "Company": {
+      "count": 368,
+      "status": "RICH",
+      "sample": [
+        {
+          "_id": {
+            "offset": 0,
+            "table": 1
+          },
+          "_label": "Company",
+          "id": "comp_openai",
+          "name": "OpenAI",
+          "domain": "The AGI Race",
+          "vision": "Build safe and beneficial artificial general intelligence and artificial superintelligence for humanity.",
+          "infrastructure_layer": "Frontier Model & Cognitive Orchestration Layer",
+          "monopoly_vector": "Frontier Cognitive Compute Monopoly & Enterprise Agent Distribution",
+          "moat_type": "Brand hegemony, developer ecosystem lock-in, frontier alignment talent density, Stargate cluster priority",
+          "founder_leverage": "Sam Altman capital syndication ($500B Stargate partnership with SoftBank, Oracle, MGX)",
+          "terafab_relationship": "Anchor consumer for Microsoft/Oracle Stargate 5GW clusters; co-designing custom 3nm/2nm ASICs via Broadcom/TSMC",
+          "capital_path": "Raised $6.6B at $157B valuation (Oct 2024); March 2026 round valued at ~$852B. Backed by Microsoft, SoftBank, Thrive Capital. $500B Stargate partnership announced.",
+          "asi_survival": "High - Primary candidate for hard ASI breakout; substantial sovereign integration and regulatory capture risk",
+          "created_at": "2026-09"
+        },
+        {
+          "_id": {
+            "offset": 1,
+            "table": 1
+          },
+          "_label": "Company",
+          "id": "comp_anthropic",
+          "name": "Anthropic",
+          "domain": "The AGI Race",
+          "vision": "Develop reliable, interpretable, and steerable frontier AI systems with constitutional alignment.",
+          "infrastructure_layer": "Frontier Model & Safety Verification Layer",
+          "monopoly_vector": "Enterprise Mission-Critical Reasoning & Autonomous Cybersecurity Orchestration",
+          "moat_type": "Mechanistic interpretability monopoly, Claude Code/Opus developer entrenchment, AWS/GCP dual-hyperscaler capital backing",
+          "founder_leverage": "Dario and Daniela Amodei technical moral authority, safety-first institutional brand, US/UK AISI partnership",
+          "terafab_relationship": "Massive consumer of AWS Trainium2/3 clusters and Google Cloud TPU v6 Trillium / TPU v7 fleets",
+          "capital_path": "Raised >$10B aggregate (Amazon $4B+, Google $2B+); Series H May 2026 at ~$965B valuation. Secondary market pricing $1.5T-$2T ahead of projected IPO.",
+          "asi_survival": "High - Differentiated alignment safety architecture creates enterprise compliance chokepoint",
+          "created_at": "2026-09"
+        }
+      ]
+    },
+    "Domain": {
+      "count": 40,
+      "status": "RICH",
+      "sample": [
+        {
+          "_id": {
+            "offset": 0,
+            "table": 2
+          },
+          "_label": "Domain",
+          "id": "dom_ai",
+          "name": "The AGI Race",
+          "current_state_2026": "Frontier multimodal reasoning, test-time compute, Chinese open-weight parity (Kimi K3, DeepSeek, Qwen)",
+          "physical_constraints": "Electrical grid capacity, datacenter thermal dissipation, wafer fab limits",
+          "capital_constraints": "$100B+ cluster financing, sovereign capital dependencies",
+          "key_players": "OpenAI, Anthropic, Google DeepMind, xAI, Meta, DeepSeek, Alibaba",
+          "prediction_2030": "Autonomous AI scientist swarms and general cognitive labor parity",
+          "prediction_2035": "Recursive self-improvement architectures transitioning toward ASI",
+          "prediction_2040": "Fully saturated post-biological cognitive infrastructure",
+          "asi_impact": "Absolute",
+          "opportunity_windows": "Inference optimization, local private clusters, neuro-symbolic reasoning",
+          "dead_zones": "Thin wrapper SaaS, commodity fine-tuning"
+        },
+        {
+          "_id": {
+            "offset": 1,
+            "table": 2
+          },
+          "_label": "Domain",
+          "id": "dom_robotics",
+          "name": "Humanoid & Embodied Robotics",
+          "current_state_2026": "50k+ global shipments, Chinese volume dominance (>80%), Western factory pilots (BMW, Amazon)",
+          "physical_constraints": "Actuator torque density, thermal dissipation in joints, battery endurance (<4h)",
+          "capital_constraints": "Hardware scaling Capex, factory tooling costs",
+          "key_players": "Figure AI, Unitree, AgiBot, Agility Robotics, Boston Dynamics, Tesla",
+          "prediction_2030": "1M+ humanoids deployed across structured industrial warehousing and assembly",
+          "prediction_2035": "Widespread domestic general-purpose household assistants and eldercare",
+          "prediction_2040": "Post-labor manufacturing singularity with self-replicating robotic supply chains",
+          "asi_impact": "Critical",
+          "opportunity_windows": "Harmonic drive supply, tactile sensor skin, fleet simulation telemetry",
+          "dead_zones": "Single-task rigid industrial arms, low-dexterity grippers"
+        }
+      ]
+    },
+    "MentalModel": {
+      "count": 258,
+      "status": "RICH",
+      "sample": [
+        {
+          "_id": {
+            "offset": 20,
+            "table": 3
+          },
+          "_label": "MentalModel",
+          "id": "mm_4bd4ce7a0c09",
+          "name": "First Principles",
+          "origin_thinker": "Aristotle",
+          "description": "Decompose problems to fundamental physical truths and build up from there.",
+          "apply_when": "Evaluating unprecedented technologies",
+          "anti_pattern": "Speed needed over precision",
+          "asi_era_validity": "Permanent"
+        },
+        {
+          "_id": {
+            "offset": 21,
+            "table": 3
+          },
+          "_label": "MentalModel",
+          "id": "mm_e95eaeea1748",
+          "name": "Physics Constraints",
+          "origin_thinker": "Richard Feynman",
+          "description": "Physical laws bind reality; software code is trivially commoditized by ASI. True moats exist only at thermodynamic limits.",
+          "apply_when": "Evaluating long-term defensibility",
+          "anti_pattern": "Pure software wrappers",
+          "asi_era_validity": "Permanent"
+        }
+      ]
+    },
+    "Decision": {
+      "count": 8,
+      "status": "SPARSE",
+      "sample": [
+        {
+          "_id": {
+            "offset": 0,
+            "table": 4
+          },
+          "_label": "Decision",
+          "id": "dec_88cc2ef5",
+          "description": "Focus initial hardware IP on Gallium-compatible structural alloys and ALD/CVD barrier coatings for orbital cooling rather than attempting standalone space fab.",
+          "date": "2026-09-01",
+          "reasoning": "Terafab cannot simultaneously solve Gallium embrittlement and 1nm lithography. Owning the heat sink controls the power grid.",
+          "mental_models_used": "First Principles, Opportunity Mapping, Physics Constraint Primacy",
+          "alternatives_considered": "Building custom nanosheet cleanroom, launching cubesat satellite constellation",
+          "predicted_outcome": "Defensible IP moat licensed to all orbital compute operators.",
+          "actual_outcome": "In progress - simulation phase underway.",
+          "lesson": "Never compete with launch or fab giants on CapEx; own their thermodynamic prerequisite."
+        },
+        {
+          "_id": {
+            "offset": 1,
+            "table": 4
+          },
+          "_label": "Decision",
+          "id": "dec_software_to_hardware_bridge",
+          "description": "Execute software AI agent intelligence services (GEO/B2B research) to generate $1M+ non-dilutive capital before physical wet-lab buildout.",
+          "date": "2026-09-05",
+          "reasoning": "Building deep tech hardware from bedroom at early-stage requires non-dilutive capital to prevent equity surrender to predatory seed funds.",
+          "mental_models_used": "Software-to-Hardware Capital Bridge, No Zero Days, Margin of Safety",
+          "alternatives_considered": "Raising traditional pre-seed venture capital in India/US.",
+          "predicted_outcome": "$50k-$100k monthly recurring revenue funding university lab testing coupons.",
+          "actual_outcome": "Active customer acquisition pipelines operating.",
+          "lesson": "Autonomous agent services provide instant cashflow with zero inventory overhead."
+        }
+      ]
+    },
+    "Prediction": {
+      "count": 153,
+      "status": "RICH",
+      "sample": [
+        {
+          "_id": {
+            "offset": 0,
+            "table": 5
+          },
+          "_label": "Prediction",
+          "id": "pred_humanoid_adoption_curve",
+          "claim": "Global humanoid robot annual shipments will exceed 500,000 units by 2030, with China accounting for over 70% of total unit manufacturing output.",
+          "domain": "dom_robotics",
+          "confidence": 0.85,
+          "timeframe": "2026-2030",
+          "evidence_for": "Unitree target of 20,000 units in 2026; AgiBot reaching 15,000 units produced in mid-2026; China National Robotics Plan aggressive state subsidies; Figure AI and Tesla building 1-unit/hour mass manufacturing lines.",
+          "evidence_against": "Actuator strain wave and planetary roller screw manufacturing bottlenecks; battery runtime limits (2-4 hours under heavy load); high upfront CapEx for Western industrial buyers during macro rate uncertainty.",
+          "resolved": false,
+          "resolution": "",
+          "resolution_date": "2030-12-31",
+          "created_at": "2026-09"
+        },
+        {
+          "_id": {
+            "offset": 1,
+            "table": 5
+          },
+          "_label": "Prediction",
+          "id": "pred_l5_saturation",
+          "claim": "Level 4/Level 5 commercial robotaxi services will exceed 25 million paid trips weekly across North America, China, and the Gulf by 2030, reducing ride-hail costs below $0.40/mile.",
+          "domain": "dom_transport",
+          "confidence": 0.8,
+          "timeframe": "2028-2032",
+          "evidence_for": "Waymo providing 500,000 paid rides/week in late 2026 scaling toward 1M; Baidu Apollo Go operating thousands of vehicles at unit-level breakeven in Wuhan; Zoox commercial launch in Las Vegas; Tesla Cybercab commercial rollouts in Austin and Nevada.",
+          "evidence_against": "Severe municipal pushback against congestion; edge-case collision liability lawsuits; harsh-weather operational halts; expensive remote teleoperation supervisor staffing ratios.",
+          "resolved": false,
+          "resolution": "",
+          "resolution_date": "2032-12-31",
+          "created_at": "2026-09"
+        }
+      ]
+    },
+    "Challenge": {
+      "count": 104,
+      "status": "RICH",
+      "sample": [
+        {
+          "_id": {
+            "offset": 0,
+            "table": 6
+          },
+          "_label": "Challenge",
+          "id": "chal_frontier_kill_dom_ai",
+          "target": "tech_frontier_adv_dom_ai",
+          "challenge_type": "Techno-Economic Kill Condition",
+          "steel_man": "A rival simpler architecture achieves 80% of performance at 10% of CapEx cost in Ai.",
+          "destruction_argument": "High fixed capital expenditure creates vulnerability if commoditization occurs faster than payback period.",
+          "severity": 8,
+          "survival_condition": "Maintain absolute IP monopoly over the lowest-level physical chokepoint in Ai."
+        },
+        {
+          "_id": {
+            "offset": 1,
+            "table": 6
+          },
+          "_label": "Challenge",
+          "id": "chal_frontier_kill_dom_semiconductors",
+          "target": "tech_frontier_adv_dom_semiconductors",
+          "challenge_type": "Techno-Economic Kill Condition",
+          "steel_man": "A rival simpler architecture achieves 80% of performance at 10% of CapEx cost in Semiconductors.",
+          "destruction_argument": "High fixed capital expenditure creates vulnerability if commoditization occurs faster than payback period.",
+          "severity": 8,
+          "survival_condition": "Maintain absolute IP monopoly over the lowest-level physical chokepoint in Semiconductors."
+        }
+      ]
+    },
+    "AgentSwarm": {
+      "count": 8,
+      "status": "SPARSE",
+      "sample": [
+        {
+          "_id": {
+            "offset": 0,
+            "table": 9
+          },
+          "_label": "AgentSwarm",
+          "id": "swarm_orbital_thermal_ops",
+          "name": "Orbital Thermal Radiator Operations Swarm",
+          "purpose": "Simulate and design high-temperature liquid metal Galinstan heat dissipation loops for 1TW orbital compute clusters.",
+          "agents": "[\"ThermalCFDAnalyst\", \"MHDControllerDesigner\", \"MaterialsCompatibilityAuditor\", \"VentureEconomicsSynthesizer\"]",
+          "framework": "LangGraph / Python Async / OpenFOAM",
+          "human_checkpoints": "[\"Capital expenditure approvals > $100\", \"Physical boundary verification before ordering test coupons\", \"Weekly founder Da Vinci notebook review\"]",
+          "output_format": "Jupyter simulation runs, verified patent draft packages, executive PDF briefs",
+          "cost_per_run": 3.25,
+          "replaces_role": "Senior Systems Architect + Thermal Engineering Team ($320k/yr traditional payroll)"
+        },
+        {
+          "_id": {
+            "offset": 1,
+            "table": 9
+          },
+          "_label": "AgentSwarm",
+          "id": "swarm_vec_orbital_thermal",
+          "name": "Zero-Human Orbital Thermal Venture Foundry",
+          "purpose": "Synthesize zero-human company operational architecture for orbital thermal rejection monopolies.",
+          "agents": "[\"LeadResearcher\", \"IPStrategist\", \"SimulationRunner\", \"OutreachOrchestrator\"]",
+          "framework": "Paperclip / n8n / MCP",
+          "human_checkpoints": "[\"Licensing contract signatures\", \"Bank account withdrawals\"]",
+          "output_format": "Company design brief + CapEx execution ledger",
+          "cost_per_run": 2.8,
+          "replaces_role": "Venture Studio Principal ($200k/yr)"
+        }
+      ]
+    },
+    "ASIScenario": {
+      "count": 52,
+      "status": "RICH",
+      "sample": [
+        {
+          "_id": {
+            "offset": 0,
+            "table": 10
+          },
+          "_label": "ASIScenario",
+          "id": "asi_soft_ruminative_coevolution",
+          "world": "soft_asi",
+          "trigger": "Test-time compute scaling and architectural efficiency (MLA/MoE) democratize frontier reasoning; open-weight parity prevents a single closed monopoly, leading to gradual multi-agent enterprise integration.",
+          "probability": 0.55,
+          "timeline": "2028-2032",
+          "impact_on_labor": "Massive transformation of software, legal, and financial white-collar labor into autonomous agent coordination; net labor displacement buffered by capital reallocation into robotics and energy.",
+          "impact_on_capital": "Capital concentrates in physical infrastructure: clean energy, high-voltage grid permits, semiconductor foundries, and advanced packaging cleanrooms.",
+          "impact_on_humanity": "Exponential acceleration of biotech (epigenetic reprogramming, mRNA vaccines) and materials science; political stability maintained through regulatory containment and open-source checks.",
+          "winners": "[\"TSMC\", \"ASML\", \"Nvidia\", \"Broadcom\", \"Open-Source Ecosystem\", \"Nuclear Power Utilities\", \"Sovereign AI Infrastructure Operators\"]",
+          "losers": "[\"Thin-wrapper SaaS applications\", \"Traditional legacy IT consulting firms\", \"Proprietary API rent-seekers facing open-weight price collapse\", \"Unhedged fossil power grids\"]",
+          "recommended_position": "Own the physical bottlenecks: hardware foundries, packaging tools, baseload nuclear power, and open-weight infrastructure orchestration."
+        },
+        {
+          "_id": {
+            "offset": 1,
+            "table": 10
+          },
+          "_label": "ASIScenario",
+          "id": "asi_hard_stargate_breakout",
+          "world": "hard_asi",
+          "trigger": "OpenAI/Microsoft Stargate or xAI Colossus achieves recursive algorithmic self-improvement in closed scientific synthetic environments, creating an intelligence explosion within a single 5GW megacluster.",
+          "probability": 0.3,
+          "timeline": "2027-2029",
+          "impact_on_labor": "Instantaneous obsolescence of all remote digital white-collar work within 18 months; economic upheaval requiring immediate sovereign emergency interventions.",
+          "impact_on_capital": "Hyper-concentration of wealth in a single sovereign-corporate entity controlling the frontier cluster; traditional financial markets revalue around compute access tokens.",
+          "impact_on_humanity": "Radical civilizational pivot: existential misalignment risk triggers international defense alerts; sovereign states attempt nationalization of the host datacenters.",
+          "winners": "[\"The lead frontier lab (OpenAI or xAI)\", \"Anchor host sovereign state (US Government)\", \"Exclusive hardware suppliers\"]",
+          "losers": "[\"All competitor AI labs\", \"Traditional commercial software companies\", \"Unprepared national economies without sovereign compute\"]",
+          "recommended_position": "Direct equity and compute-capacity allocation in the lead frontier lab; hard physical assets (land, energy, gold, defense infrastructure)."
+        }
+      ]
+    },
+    "ResourceNode": {
+      "count": 197,
+      "status": "RICH",
+      "sample": [
+        {
+          "_id": {
+            "offset": 0,
+            "table": 11
+          },
+          "_label": "ResourceNode",
+          "id": "res_high_na_euv_scanners",
+          "name": "High-NA EUV Photolithography Scanners (ASML EXE:5000/5200)",
+          "type": "Capital Equipment & Industrial Tool Monopoly",
+          "why_scarce": "ASML is the sole global manufacturer. Production capacity is physically capped at 10-20 units per year due to precision Carl Zeiss mirror polishing and Cymer EUV laser supply chains.",
+          "current_controller": "ASML (Veldhoven, Netherlands) / Carl Zeiss SMT (Germany)",
+          "access_path": "$380M-$400M per tool purchase contract with 3-year pre-order queue and Dutch/US sovereign export approval.",
+          "value_2040": "$150 Billion (Substrate upon which all future sub-1nm computing rests)"
+        },
+        {
+          "_id": {
+            "offset": 1,
+            "table": 11
+          },
+          "_label": "ResourceNode",
+          "id": "res_cowos_packaging_cleanrooms",
+          "name": "TSMC Advanced CoWoS-L / SoIC Heterogeneous Packaging Cleanrooms",
+          "type": "Advanced Manufacturing Capacity",
+          "why_scarce": "Cleanroom footprint requiring extreme particle purity (Class 1), specialized sub-micron stepper tools, and complex thermal compression bonder fleets. Capacity is 100% committed through 2026/2027.",
+          "current_controller": "TSMC (Zhunan Advanced Backend Fab 6, Taichung, Chiayi)",
+          "access_path": "Multi-billion dollar long-term non-cancellable wafer commitments and executive allocation by TSMC management.",
+          "value_2040": "$250 Billion (The physical interconnect medium uniting multi-tile AI silicon)"
+        }
+      ]
+    },
+    "FounderLeverage": {
+      "count": 7,
+      "status": "SPARSE",
+      "sample": [
+        {
+          "_id": {
+            "offset": 0,
+            "table": 13
+          },
+          "_label": "FounderLeverage",
+          "id": "lev_demographic_cognitive",
+          "leverage_type": "demographic",
+          "description": "Frontier founder in Global / Remote navigating STEM Curriculum curriculum alongside frontier engineering. Ultra-high neuroplasticity, zero legacy enterprise baggage, long compounding runway across the 2026-2046 ASI transition horizon.",
+          "how_to_build": "14-16 hour daily deep work sprints, daily Da Vinci notebook synthesis blocks, ruthless time prioritization, elimination of low-signal social distractions.",
+          "timeline": "Active / 2026-2046 continuous compounding",
+          "compounds_with": "[\"Vanguard learning velocity\", \"Aetherix/Ultron agent systems\"]"
+        },
+        {
+          "_id": {
+            "offset": 1,
+            "table": 13
+          },
+          "_label": "FounderLeverage",
+          "id": "lev_hardware_compute",
+          "leverage_type": "hardware",
+          "description": "Operating under strict physical constraints of a sovereign compute workstation (high-efficiency local hardware environment); forces extreme algorithmic efficiency, local model quantization (MLX/GGUF), anti-context-rot pruning, and lean deterministic state machines over brute-force compute bloat.",
+          "how_to_build": "Deploy quantized local weights, aggressive context compaction pipelines, deterministic state machines, and local embedding caches.",
+          "timeline": "Immediate / Continuous",
+          "compounds_with": "[\"Demographic neuroplasticity\", \"Sovereign agent swarms\"]"
+        }
+      ]
+    },
+    "KnowledgeEpisode": {
+      "count": 133,
+      "status": "RICH",
+      "sample": [
+        {
+          "_id": {
+            "offset": 0,
+            "table": 14
+          },
+          "_label": "KnowledgeEpisode",
+          "id": "ep_cfet_scaling_limits",
+          "source": "IEDM 2024 / VLSI 2026 Proceedings",
+          "content_summary": "Monolithic CFET recovers up to 50% cell footprint area by vertically stacking nFET and pFET at 42nm CPP.",
+          "domain": "dom_semiconductors",
+          "key_entities": "[\"tech_mcfet_3d_monolithic\", \"comp_imec_cfet_core\"]",
+          "key_insights": "[\"CFET enables 1.8x area scaling without aggressive CPP shrinking below 40nm\", \"Middle Dielectric Isolation (MDI) separates tiers with <30nm gap\"]",
+          "contradicts": "[\"Claims that silicon density terminates at 2nm\"]",
+          "supports": "[\"The Coherent Compute hard currency thesis\"]",
+          "ingested_at": "2026-09-11"
+        },
+        {
+          "_id": {
+            "offset": 1,
+            "table": 14
+          },
+          "_label": "KnowledgeEpisode",
+          "id": "ep_bspdn_thermal_bottleneck",
+          "source": "REPORT_44_Sub_1nm_2D_Materials_Post_Silicon_Compute_Roadmap_2026_2038.md",
+          "content_summary": "Comprehensive analysis of Intel PowerVia vs TSMC Super Power Rail and the +14C to +25C thermal hotspot penalty.",
+          "domain": "dom_semiconductors",
+          "key_entities": "[\"tech_bspdn_super_power_rail\", \"comp_tsmc_spr_division\"]",
+          "key_insights": "[\"BSPDN eliminates 30% frontside track congestion\", \"Substrate thinning requires Aluminum Nitride (AlN) or diamond dielectric bonding to shed heat\"]",
+          "contradicts": "[\"Assumptions that backside power is a purely electrical optimization with zero thermal penalty\"]",
+          "supports": "[\"The Coherent Compute hard currency thesis\"]",
+          "ingested_at": "2026-09-11"
+        }
+      ]
+    },
+    "Memory": {
+      "count": 35,
+      "status": "RICH",
+      "sample": [
+        {
+          "_id": {
+            "offset": 0,
+            "table": 15
+          },
+          "_label": "Memory",
+          "id": "mem_founder_strategic_1",
+          "memory_type": "strategic_milestone",
+          "title": "Strategic Frontier Invariant 1",
+          "content": "Deep analysis of foundational constraint and leverage vector 1 for Operator's 2026-2046 deep-tech masterplan.",
+          "summary": "Frontier asset vector 1",
+          "source": "Operator Strategic Codex",
+          "source_type": "founder_journal",
+          "importance_score": 0.95,
+          "confidence_score": 0.98,
+          "project_name": "FUTURE OS",
+          "tags": "['founder', 'deep_tech', 'asi_transition']",
+          "archived": false,
+          "created_at": "2026-09-11",
+          "embedding": "[]"
+        },
+        {
+          "_id": {
+            "offset": 1,
+            "table": 15
+          },
+          "_label": "Memory",
+          "id": "mem_founder_strategic_2",
+          "memory_type": "strategic_milestone",
+          "title": "Strategic Frontier Invariant 2",
+          "content": "Deep analysis of foundational constraint and leverage vector 2 for Operator's 2026-2046 deep-tech masterplan.",
+          "summary": "Frontier asset vector 2",
+          "source": "Operator Strategic Codex",
+          "source_type": "founder_journal",
+          "importance_score": 0.95,
+          "confidence_score": 0.98,
+          "project_name": "FUTURE OS",
+          "tags": "['founder', 'deep_tech', 'asi_transition']",
+          "archived": false,
+          "created_at": "2026-09-11",
+          "embedding": "[]"
+        }
+      ]
+    },
+    "Era": {
+      "count": 3,
+      "status": "SPARSE",
+      "sample": [
+        {
+          "_id": {
+            "offset": 0,
+            "table": 65
+          },
+          "_label": "Era",
+          "name": "Trauma Transition",
+          "span": "2026-2030"
+        },
+        {
+          "_id": {
+            "offset": 1,
+            "table": 65
+          },
+          "_label": "Era",
+          "name": "Embodied Era",
+          "span": "2030-2035"
+        }
+      ]
+    },
+    "Opportunity": {
+      "count": 52,
+      "status": "RICH",
+      "sample": [
+        {
+          "_id": {
+            "offset": 0,
+            "table": 64
+          },
+          "_label": "Opportunity",
+          "description": "Manufacture and deploy megawatt CVD diamond vacuum radiator wings for orbital AI clusters at $150/kg launch economics"
+        },
+        {
+          "_id": {
+            "offset": 1,
+            "table": 64
+          },
+          "_label": "Opportunity",
+          "description": "Commercialize all-metal high-temperature rotary steerable systems (RSS) rated to 250C for ultra-deep supercritical geothermal drilling"
+        }
+      ]
+    },
+    "Startup": {
+      "count": 52,
+      "status": "RICH",
+      "sample": [
+        {
+          "_id": {
+            "offset": 0,
+            "table": 62
+          },
+          "_label": "Startup",
+          "name": "Aetherix Orbital Thermal",
+          "founder_age": 16,
+          "focus": "Deployable CVD diamond vacuum radiator foils and loop heat pipes for megawatt space AI compute clusters"
+        },
+        {
+          "_id": {
+            "offset": 1,
+            "table": 62
+          },
+          "_label": "Startup",
+          "name": "Ultron Sovereign Defense",
+          "founder_age": 16,
+          "focus": "Autonomous counter-swarm directed energy Gauss nodes and Byzantine-fault-tolerant C2 fortresses"
+        }
+      ]
+    },
+    "Competitor": {
+      "count": 52,
+      "status": "RICH",
+      "sample": [
+        {
+          "_id": {
+            "offset": 0,
+            "table": 63
+          },
+          "_label": "Competitor",
+          "name": "Legacy Terrestrial Cloud Hyperscalers",
+          "architecture": "Centralized mega-datacenters relying on vulnerable terrestrial high-voltage transmission grids and river cooling",
+          "flaw": "Vulnerable to physical grid interconnection queues (>7 years), local water rights disputes, and HEMP E1 electromagnetic pulses"
+        },
+        {
+          "_id": {
+            "offset": 1,
+            "table": 63
+          },
+          "_label": "Competitor",
+          "name": "Monolithic Legacy Air Defense Contractors",
+          "architecture": "Multi-million dollar non-reusable kinetic missile interceptors (Patriot PAC-3, SM-6)",
+          "flaw": "Asymmetric cost exhaustion: spending $4M to intercept a $20k drone guarantees magazine depletion and fiscal ruin"
+        }
+      ]
+    }
+  },
+  "relationship_tables": {
+    "PREREQUISITE_OF": {
+      "count": 373,
+      "status": "DENSE",
+      "sample": [
+        {
+          "a.name": "Calculus: Derivatives, Integrals, ODEs, Laplace",
+          "a.id": "eng-01",
+          "b.name": "Linear Algebra + Numerical Methods",
+          "b.id": "eng-02"
+        },
+        {
+          "a.name": "Linear Algebra + Numerical Methods",
+          "a.id": "eng-02",
+          "b.name": "Classical Mechanics + Thermodynamics",
+          "b.id": "eng-03"
+        }
+      ]
+    },
+    "ENABLES_SKILL": {
+      "count": 262,
+      "status": "DENSE",
+      "sample": [
+        {
+          "a.name": "Calculus: Derivatives, Integrals, ODEs, Laplace",
+          "a.id": "eng-01",
+          "b.name": "Embedded C/C++ & RTOS",
+          "b.id": "skill_embedded"
+        },
+        {
+          "a.name": "Calculus: Derivatives, Integrals, ODEs, Laplace",
+          "a.id": "eng-01",
+          "b.name": "Robotics & Spatial AI",
+          "b.id": "skill_robotics"
+        }
+      ]
+    },
+    "LOGGED_IN": {
+      "count": 30,
+      "status": "DENSE",
+      "sample": [
+        {
+          "a.name": null,
+          "a.id": "sess_p1_01",
+          "b.name": "Calculus: Derivatives, Integrals, ODEs, Laplace",
+          "b.id": "eng-01"
+        },
+        {
+          "a.name": null,
+          "a.id": "sess_p1_01",
+          "b.name": "Linear Algebra + Numerical Methods",
+          "b.id": "eng-02"
+        }
+      ]
+    },
+    "BRIDGES_TO_TECH": {
+      "count": 140,
+      "status": "DENSE",
+      "sample": [
+        {
+          "a.name": "Calculus: Derivatives, Integrals, ODEs, Laplace",
+          "a.id": "eng-01",
+          "b.name": "ZKP Hardware",
+          "b.id": "tech_8"
+        },
+        {
+          "a.name": "Calculus: Derivatives, Integrals, ODEs, Laplace",
+          "a.id": "eng-01",
+          "b.name": "Photonic Interconnects",
+          "b.id": "tech_1"
+        }
+      ]
+    },
+    "APPLIES_CONSTRAINT": {
+      "count": 228,
+      "status": "DENSE",
+      "sample": [
+        {
+          "a.name": null,
+          "a.id": "phys_quantum_tunneling_sub2nm",
+          "b.name": "Calculus: Derivatives, Integrals, ODEs, Laplace",
+          "b.id": "eng-01"
+        },
+        {
+          "a.name": null,
+          "a.id": "phys_quantum_tunneling_sub2nm",
+          "b.name": "Electromagnetism + Fluid Mechanics (intro)",
+          "b.id": "eng-04"
+        }
+      ]
+    },
+    "SUPPORTS": {
+      "count": 585,
+      "status": "DENSE",
+      "sample": [
+        {
+          "a.name": null,
+          "a.id": "idea_cfet_pdk_automation",
+          "b.name": "First Principles",
+          "b.id": "mm_4bd4ce7a0c09"
+        },
+        {
+          "a.name": null,
+          "a.id": "idea_cfet_pdk_automation",
+          "b.name": "Regret Minimization",
+          "b.id": "mm_2a6e2e5c9d2e"
+        }
+      ]
+    },
+    "CONTRADICTS": {
+      "count": 47,
+      "status": "DENSE",
+      "sample": [
+        {
+          "a.name": null,
+          "a.id": "pred_humanoid_adoption_curve",
+          "b.name": null,
+          "b.id": "pred_l5_saturation"
+        },
+        {
+          "a.name": null,
+          "a.id": "pred_autonomous_weapons_procurement",
+          "b.name": null,
+          "b.id": "pred_chinese_humanoid_dominance"
+        }
+      ]
+    },
+    "BELONGS_TO": {
+      "count": 617,
+      "status": "DENSE",
+      "sample": [
+        {
+          "a.name": null,
+          "a.id": "idea_cfet_pdk_automation",
+          "b.name": "The AGI Race",
+          "b.id": "dom_ai"
+        },
+        {
+          "a.name": null,
+          "a.id": "idea_cfet_pdk_automation",
+          "b.name": "Energy: Fusion, Fission & Hyperscaler Power",
+          "b.id": "dom_energy"
+        }
+      ]
+    },
+    "DEPENDS_ON": {
+      "count": 428,
+      "status": "DENSE",
+      "sample": [
+        {
+          "a.name": "SMRs",
+          "a.id": "tech_2",
+          "b.name": "Photonic Interconnects",
+          "b.id": "tech_1"
+        },
+        {
+          "a.name": "Solid State Batteries",
+          "a.id": "tech_3",
+          "b.name": "SMRs",
+          "b.id": "tech_2"
+        }
+      ]
+    },
+    "THREATENS": {
+      "count": 163,
+      "status": "DENSE",
+      "sample": [
+        {
+          "a.name": null,
+          "a.id": "asi_soft_ruminative_coevolution",
+          "b.name": "Google DeepMind",
+          "b.id": "comp_deepmind"
+        },
+        {
+          "a.name": null,
+          "a.id": "asi_soft_ruminative_coevolution",
+          "b.name": "Anthropic",
+          "b.id": "comp_anthropic"
+        }
+      ]
+    },
+    "ENABLES": {
+      "count": 245,
+      "status": "DENSE",
+      "sample": [
+        {
+          "a.name": "Photonic Interconnects",
+          "a.id": "tech_1",
+          "b.name": "Energy Infrastructure",
+          "b.id": "vec_1"
+        },
+        {
+          "a.name": "SMRs",
+          "a.id": "tech_2",
+          "b.name": "Robotic Infrastructure",
+          "b.id": "vec_2"
+        }
+      ]
+    },
+    "CHALLENGES": {
+      "count": 124,
+      "status": "DENSE",
+      "sample": [
+        {
+          "a.name": null,
+          "a.id": "chal_frontier_kill_dom_ai",
+          "b.name": null,
+          "b.id": "idea_frontier_venture_dom_semiconductors"
+        },
+        {
+          "a.name": null,
+          "a.id": "chal_frontier_kill_dom_ai",
+          "b.name": null,
+          "b.id": "idea_cfet_pdk_automation"
+        }
+      ]
+    },
+    "APPLIES_TO": {
+      "count": 515,
+      "status": "DENSE",
+      "sample": [
+        {
+          "a.name": "First Principles",
+          "a.id": "mm_4bd4ce7a0c09",
+          "b.name": "The AGI Race",
+          "b.id": "dom_ai"
+        },
+        {
+          "a.name": "First Principles",
+          "a.id": "mm_4bd4ce7a0c09",
+          "b.name": "Quantum Computing",
+          "b.id": "dom_quantum"
+        }
+      ]
+    },
+    "CONSTRAINS": {
+      "count": 618,
+      "status": "DENSE",
+      "sample": [
+        {
+          "a.name": null,
+          "a.id": "phys_quantum_tunneling_sub2nm",
+          "b.name": "Photonic Interconnects",
+          "b.id": "tech_1"
+        },
+        {
+          "a.name": null,
+          "a.id": "phys_quantum_tunneling_sub2nm",
+          "b.name": "Co-Packaged Optics & Silicon Photonics Fabric (CPO)",
+          "b.id": "tech_silicon_photonics_cpo"
+        }
+      ]
+    },
+    "PART_OF": {
+      "count": 302,
+      "status": "DENSE",
+      "sample": [
+        {
+          "a.name": null,
+          "a.id": "idea_cfet_pdk_automation",
+          "b.name": "Energy Infrastructure",
+          "b.id": "vec_1"
+        },
+        {
+          "a.name": null,
+          "a.id": "idea_closed_loop_supercritical_egs",
+          "b.name": "Robotic Infrastructure",
+          "b.id": "vec_2"
+        }
+      ]
+    }
+  }
+}

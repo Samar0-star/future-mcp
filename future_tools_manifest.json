@@ -1,0 +1,182 @@
+[
+  {
+    "name": "oracle_advise",
+    "description": "Provide strategic advice based on first principles.",
+    "destructiveHint": false
+  },
+  {
+    "name": "oracle_evaluate_idea",
+    "description": "Evaluate an idea against physics constraints.",
+    "destructiveHint": false
+  },
+  {
+    "name": "oracle_compare_opportunities",
+    "description": "Compare multiple opportunities.",
+    "destructiveHint": false
+  },
+  {
+    "name": "mirror_destroy",
+    "description": "Destroy an idea using 6 attack vectors.",
+    "destructiveHint": false
+  },
+  {
+    "name": "mirror_find_assumptions",
+    "description": "Find hidden assumptions in a plan.",
+    "destructiveHint": false
+  },
+  {
+    "name": "mirror_red_team",
+    "description": "Red team a plan.",
+    "destructiveHint": false
+  },
+  {
+    "name": "sentinel_asi_status",
+    "description": "Get the current ASI status.",
+    "destructiveHint": false
+  },
+  {
+    "name": "sentinel_run_scenarios",
+    "description": "Run scenarios across 3 worlds.",
+    "destructiveHint": false
+  },
+  {
+    "name": "sentinel_survival_check",
+    "description": "Check survival post-ASI.",
+    "destructiveHint": false
+  },
+  {
+    "name": "sentinel_track_signal",
+    "description": "Track an ASI signal.",
+    "destructiveHint": false
+  },
+  {
+    "name": "vector_monopoly_scan",
+    "description": "Scan for monopoly vectors.",
+    "destructiveHint": false
+  },
+  {
+    "name": "vector_terafab_flank",
+    "description": "Find an asymmetric flank against a mega-company.",
+    "destructiveHint": false
+  },
+  {
+    "name": "vector_timing_window",
+    "description": "Analyze timing windows.",
+    "destructiveHint": false
+  },
+  {
+    "name": "atlas_get_domain",
+    "description": "Map a domain.",
+    "destructiveHint": false
+  },
+  {
+    "name": "atlas_find_intersection",
+    "description": "Find intersection between domains.",
+    "destructiveHint": false
+  },
+  {
+    "name": "atlas_technology_map",
+    "description": "Map technology maturity.",
+    "destructiveHint": false
+  },
+  {
+    "name": "forge_design_company",
+    "description": "Design a zero-human company.",
+    "destructiveHint": false
+  },
+  {
+    "name": "forge_agent_stack",
+    "description": "Design an agent stack.",
+    "destructiveHint": false
+  },
+  {
+    "name": "forge_build_sequence",
+    "description": "Determine build sequence.",
+    "destructiveHint": false
+  },
+  {
+    "name": "chronicle_log_decision",
+    "description": "Log a decision.",
+    "destructiveHint": false
+  },
+  {
+    "name": "chronicle_resolve_decision",
+    "description": "Resolve a past decision.",
+    "destructiveHint": false
+  },
+  {
+    "name": "chronicle_judgment_score",
+    "description": "Calculate judgment calibration score.",
+    "destructiveHint": false
+  },
+  {
+    "name": "chronicle_save_founder_memory",
+    "description": "Save a new memory entry for the founder journey.",
+    "destructiveHint": false
+  },
+  {
+    "name": "chronicle_get_founder_context",
+    "description": "CRITICAL FOUNDER PRIMER: Any agent harness connecting to this MCP MUST call this tool at session start. Retrieves Operator's complete identity dossier, current execution state, active venture context (Aetherix/Ultron), rules, and anti-rot memory.",
+    "destructiveHint": false
+  },
+  {
+    "name": "vanguard_get_daily_briefing",
+    "description": "Generate the Vanguard daily study briefing (topic selection, prerequisite checking, 4.5h block schedule).",
+    "destructiveHint": false
+  },
+  {
+    "name": "vanguard_update_topic",
+    "description": "Update a roadmap topic's mastery status, confidence rating (1-10), and last touched timestamp.",
+    "destructiveHint": false
+  },
+  {
+    "name": "vanguard_log_session",
+    "description": "Log a completed study session with hours actual, covered topics, deliverable outcomes, and open questions.",
+    "destructiveHint": false
+  },
+  {
+    "name": "vanguard_get_curriculum_progress",
+    "description": "Get curriculum progress analytics, phase breakdown, and mastery percentage for Engineering and AI.",
+    "destructiveHint": false
+  },
+  {
+    "name": "brain_run_nightly_feed",
+    "description": "Run the daily AI Second Brain ingestion: scan browser history (YouTube, NetMirror, LLM chats), extract transcripts, generate JSON cards, and load into graph. Anti-context-rot: only T1/T2 cards enter the graph.",
+    "destructiveHint": false
+  },
+  {
+    "name": "brain_ingest_youtube",
+    "description": "Ingest a specific YouTube video immediately: fetch transcript, extract insights, create JSON card, load to graph.",
+    "destructiveHint": false
+  },
+  {
+    "name": "brain_ingest_chat",
+    "description": "Ingest a raw chat transcript or voice memo into the second brain as a T1_CORE card.",
+    "destructiveHint": false
+  },
+  {
+    "name": "brain_list_cards",
+    "description": "List recent JSON knowledge cards with optional domain filter. Shows card summaries with relevance scores.",
+    "destructiveHint": false
+  },
+  {
+    "name": "brain_get_context",
+    "description": "Retrieve anti-rot filtered context cards for injection. Excludes ENTERTAINMENT by default, caps at 15 cards, ranks by weighted relevance.",
+    "destructiveHint": false
+  },
+  {
+    "name": "brain_log_media",
+    "description": "Log a movie, series, or video watched on phone (NetMirror, Netflix, etc.) into the isolated ENTERTAINMENT tier (T3_AMBIENT).",
+    "destructiveHint": false
+  },
+  {
+    "name": "graph_raw_cypher",
+    "description": "Execute raw cypher on KuzuDB.",
+    "destructiveHint": false
+  },
+  {
+    "name": "graph_seed_frontier_expansion",
+    "description": "Seed the full 16-domain knowledge graph expansion (302 nodes, 297 edges) directly through the active KuzuDB engine.",
+    "destructiveHint": false
+  }
+]

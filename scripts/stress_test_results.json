@@ -1,0 +1,32 @@
+[
+  {
+    "test": "1. ORACLE: Subterranean Nuclear Data Centers",
+    "status": "SUCCESS",
+    "elapsed_seconds": 63.18,
+    "output_preview": "{'system': 'oracle', 'action': 'evaluate_idea', 'idea_id': 'idea_b7f49c74', 'result': 'Error calling NVIDIA NIM API after 5 attempts (Status 410): {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model \\'z-ai/glm-5.2\\' has reached its end of life on 2026-08-21T09:00:00Z and is no long..."
+  },
+  {
+    "test": "2. VECTOR: Solid-State Battery (ASSB) Chokepoint Scan",
+    "status": "SUCCESS",
+    "elapsed_seconds": 62.15,
+    "output_preview": "{'system': 'vector', 'action': 'monopoly_scan', 'result': 'Error calling NVIDIA NIM API after 5 attempts (Status 410): {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model \\'z-ai/glm-5.2\\' has reached its end of life on 2026-08-21T09:00:00Z and is no longer available.\"}\\n\\n\\nFallbac..."
+  },
+  {
+    "test": "3. SENTINEL: AI Software Agent Survival Post-ASI",
+    "status": "SUCCESS",
+    "elapsed_seconds": 62.22,
+    "output_preview": "{'system': 'sentinel', 'action': 'survival_check', 'result': 'Error calling NVIDIA NIM API after 5 attempts (Status 410): {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model \\'z-ai/glm-5.2\\' has reached its end of life on 2026-08-21T09:00:00Z and is no longer available.\"}\\n\\n\\nFall..."
+  },
+  {
+    "test": "4. FORGE: Zero-Human Automated PCBA Fault-Isolation Swarm",
+    "status": "SUCCESS",
+    "elapsed_seconds": 63.03,
+    "output_preview": "{'system': 'forge', 'action': 'design_company', 'result': 'Error calling NVIDIA NIM API after 5 attempts (Status 410): {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model \\'z-ai/glm-5.2\\' has reached its end of life on 2026-08-21T09:00:00Z and is no longer available.\"}\\n\\n\\nFallbac..."
+  },
+  {
+    "test": "5. VANGUARD: Daily Briefing & Topic Traversal",
+    "status": "SUCCESS",
+    "elapsed_seconds": 0.06,
+    "output_preview": "{'day': 'Friday', 'date': '2026-08-21', 'domain': 'AI', 'target_hours': 4.5, 'blocks': [{'block': 1, 'duration_hours': 2.0, 'topic_id': 'ai-09', 'topic_name': 'MLPs, Backpropagation (derive by hand)', 'phase': 'P3', 'focus_level': 0.4, 'deliverable_required': False, 'key_concepts': ['MLPs', 'forward..."
+  }
+]

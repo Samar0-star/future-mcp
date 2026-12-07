@@ -1,0 +1,13 @@
+MATCH (p:PhysicsConstraint), (t:Technology) WHERE p.id = "phys_halting_problem_incompleteness" AND t.id = "tech_lean4_autoformalizer" CREATE (p)-[:CONSTRAINS]->(t);
+MATCH (p:PhysicsConstraint), (t:Technology) WHERE p.id = "phys_dram_memory_bandwidth_wall" AND t.id = "tech_zero_cost_edge_inference" CREATE (p)-[:CONSTRAINS]->(t);
+MATCH (p:PhysicsConstraint), (t:Technology) WHERE p.id = "phys_thermodynamic_reversible_landauer_limit" AND t.id = "tech_zero_cost_edge_inference" CREATE (p)-[:CONSTRAINS]->(t);
+MATCH (t1:Technology), (t2:Technology) WHERE t1.id = "tech_scholar_prosecutor_consensus" AND t2.id = "tech_kuzu_micro_context_retriever" CREATE (t1)-[:DEPENDS_ON]->(t2);
+MATCH (t1:Technology), (t2:Technology) WHERE t1.id = "tech_prosecutor_falsification_agent" AND t2.id = "tech_lean4_autoformalizer" CREATE (t1)-[:DEPENDS_ON]->(t2);
+MATCH (t1:Technology), (t2:Technology) WHERE t1.id = "tech_survivor_ledger_graph_engine" AND t2.id = "tech_kuzu_micro_context_retriever" CREATE (t1)-[:DEPENDS_ON]->(t2);
+MATCH (t1:Technology), (t2:Technology) WHERE t1.id = "tech_zero_cost_edge_inference" AND t2.id = "tech_scholar_prosecutor_consensus" CREATE (t1)-[:DEPENDS_ON]->(t2);
+MATCH (t1:Technology), (t2:Technology) WHERE t1.id = "tech_speculative_verification_pipeline" AND t2.id = "tech_prosecutor_falsification_agent" CREATE (t1)-[:DEPENDS_ON]->(t2);
+MATCH (ch:Challenge), (i:Idea) WHERE ch.id = "chal_lean4_autoformalization_semantic_drift" AND i.id = "tech_lean4_aristotle_mcgs" CREATE (ch)-[:CHALLENGES]->(i);
+MATCH (ch:Challenge), (i:Idea) WHERE ch.id = "chal_mac_mini_unified_memory_thrash" AND i.id = "tech_sovereign_16gb_mlx_runtime" CREATE (ch)-[:CHALLENGES]->(i);
+MATCH (t:Technology), (mv:MonopolyVector) WHERE t.id = "tech_scholar_prosecutor_consensus" AND mv.id = "vec_1" CREATE (t)-[:ENABLES]->(mv);
+MATCH (t:Technology), (mv:MonopolyVector) WHERE t.id = "tech_kuzu_micro_context_retriever" AND mv.id = "vec_1" CREATE (t)-[:ENABLES]->(mv);
+MATCH (t:Technology), (mv:MonopolyVector) WHERE t.id = "tech_lean4_autoformalizer" AND mv.id = "vec_1" CREATE (t)-[:ENABLES]->(mv);

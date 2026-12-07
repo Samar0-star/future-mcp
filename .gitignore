@@ -1,0 +1,54 @@
+# Environment & Secrets
+.env
+.env.local
+
+# Python & Node artifacts
+.venv/
+.venv313/
+venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+portal/node_modules/
+portal/dist/
+portal/*.tsbuildinfo
+
+# Extracted/Local Databases & Logs (asi_graph_db.gz is tracked and auto-extracted on startup)
+asi_graph_db
+asi_graph_db.wal
+asi_graph_db.lock
+asi_graph_db.extracting.*
+*.wal
+*.lock
+*.bak
+*.staging*
+future.kuzu
+oracle.db
+test_db
+data/
+server_log.txt
+server.log
+mcp_traffic.log
+*.log
+db_exhaustive_inventory.json
+
+# Personal / Private Operator Dossiers (never commit personal docs)
+docs/IDENTITY.md
+docs/APEX_FOUNDER_MASTERPLAN.md
+docs/BUSINESS.md
+docs/COFOUNDER_*.md
+docs/CURRENT_STATE.md
+docs/DECISIONS.md
+docs/GOALS.md
+docs/LEGAL_CORPORATE_VISA_SCAFFOLDING.md
+docs/LESSONS.md
+docs/NETWORK.md
+docs/OPPORTUNITIES.md
+docs/PRIORITIES.md
+docs/SECOND_BRAIN_DAILY_CONTEXT.md
+docs/TASKS.md
+docs/UNIFIED_COFOUNDER_ACQUISITION_MASTER_STRATEGY.md
+docs/claude_conversation.md
+
+.DS_Store

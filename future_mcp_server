@@ -1,0 +1,18 @@
+#!/bin/bash
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+export PYTHONPATH="$SCRIPT_DIR${PYTHONPATH:+:$PYTHONPATH}"
+export PYTHONUNBUFFERED="1"
+export KUZU_DB_PATH="${KUZU_DB_PATH:-$SCRIPT_DIR/asi_graph_db}"
+export LLM_MODE="${LLM_MODE:-nvidia}"
+export NVIDIA_ENDPOINT="${NVIDIA_ENDPOINT:-https://integrate.api.nvidia.com/v1/chat/completions}"
+export NVIDIA_MODEL="${NVIDIA_MODEL:-deepseek-ai/deepseek-v4.1-flash}"
+
+PYTHON_BIN="$SCRIPT_DIR/.venv313/bin/python"
+if [ ! -x "$PYTHON_BIN" ]; then
+    PYTHON_BIN="$SCRIPT_DIR/.venv/bin/python"
+fi
+if [ ! -x "$PYTHON_BIN" ]; then
+    PYTHON_BIN="$(command -v python3)"
+fi
+
+exec "$PYTHON_BIN" -u -m future.server "$@"

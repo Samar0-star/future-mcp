@@ -1,0 +1,319 @@
+{
+  "nodes": {
+    "Domain": 55,
+    "Company": 417,
+    "Technology": 523,
+    "Prediction": 212,
+    "PhysicsConstraint": 369,
+    "ResourceNode": 197,
+    "ASIScenario": 52,
+    "MentalModel": 258,
+    "MonopolyVector": 8,
+    "FounderLeverage": 7,
+    "Idea": 362,
+    "Challenge": 140,
+    "AgentSwarm": 8,
+    "Decision": 8,
+    "KnowledgeEpisode": 147,
+    "Memory": 5,
+    "RoadmapTopic": 207,
+    "Skill": 10,
+    "StudySession": 11
+  },
+  "relationships": {
+    "COMP_IN_DOMAIN": 2083,
+    "TECH_IN_DOMAIN": 1494,
+    "PRED_IN_DOMAIN": 970,
+    "RES_IN_DOMAIN": 853,
+    "COMP_BUILDS_TECH": 1497,
+    "SCENARIO_ENABLES_COMP": 232,
+    "DEPENDS_ON": 497,
+    "CONSTRAINS": 680,
+    "THREATENS": 163,
+    "PART_OF": 318
+  },
+  "domains": [
+    {
+      "id": "dom_ai",
+      "name": "The AGI Race",
+      "asi_impact": "Absolute"
+    },
+    {
+      "id": "dom_robotics",
+      "name": "Humanoid & Embodied Robotics",
+      "asi_impact": "Critical"
+    },
+    {
+      "id": "dom_androids",
+      "name": "Realistic Androids & Human-Facsimile",
+      "asi_impact": "High"
+    },
+    {
+      "id": "dom_transport",
+      "name": "Autonomous Vehicles & Robotic Transport",
+      "asi_impact": "Medium"
+    },
+    {
+      "id": "dom_semiconductors",
+      "name": "Semiconductors & Compute Fabric",
+      "asi_impact": "Absolute"
+    },
+    {
+      "id": "dom_quantum",
+      "name": "Quantum Computing",
+      "asi_impact": "High"
+    },
+    {
+      "id": "dom_space",
+      "name": "Space & Off-World Expansion",
+      "asi_impact": "High"
+    },
+    {
+      "id": "dom_energy",
+      "name": "Energy: Fusion, Fission & Hyperscaler Power",
+      "asi_impact": "Critical"
+    },
+    {
+      "id": "dom_longevity",
+      "name": "Longevity, Biotech & Cellular Rejuvenation",
+      "asi_impact": "High"
+    },
+    {
+      "id": "dom_neuro",
+      "name": "Brain-Computer Interfaces & Neurotech",
+      "asi_impact": "High"
+    },
+    {
+      "id": "dom_defense",
+      "name": "Defense, Dual-Use & Autonomous Weapons",
+      "asi_impact": "Critical"
+    },
+    {
+      "id": "dom_abundance",
+      "name": "Economics of Abundance & Post-Labor",
+      "asi_impact": "Critical"
+    },
+    {
+      "id": "dom_sovereign_capital",
+      "name": "Sovereign Capital & Geopolitics",
+      "asi_impact": "Critical"
+    },
+    {
+      "id": "dom_ai_safety",
+      "name": "AI Safety, Existential Risk & Governance",
+      "asi_impact": "Absolute"
+    },
+    {
+      "id": "dom_adjacent",
+      "name": "Adjacent & Under-Discussed Frontiers",
+      "asi_impact": "Medium"
+    },
+    {
+      "id": "dom_ai_biology",
+      "name": "AI Drug Discovery & Computational Biology",
+      "asi_impact": "Absolute"
+    },
+    {
+      "id": "dom_smr_nuclear",
+      "name": "Next-Generation Nuclear & Micro-Fission",
+      "asi_impact": "Critical"
+    },
+    {
+      "id": "dom_geothermal",
+      "name": "The Geothermal Renaissance",
+      "asi_impact": "Critical"
+    },
+    {
+      "id": "dom_space_resources",
+      "name": "Space Resources & Asteroid Mining",
+      "asi_impact": "High"
+    },
+    {
+      "id": "dom_agentic_commerce",
+      "name": "Agentic Commerce & AI Financial Rails",
+      "asi_impact": "Critical"
+    },
+    {
+      "id": "dom_ai_regulation",
+      "name": "The Global AI Regulation Patchwork",
+      "asi_impact": "Absolute"
+    },
+    {
+      "id": "dom_materials_science",
+      "name": "Materials Science: Room-Temperature Superconductors",
+      "asi_impact": "Absolute"
+    },
+    {
+      "id": "dom_cellular_agriculture",
+      "name": "Cellular Agriculture & Future of Food",
+      "asi_impact": "Medium"
+    },
+    {
+      "id": "dom_synthetic_media",
+      "name": "Synthetic Media, Deepfakes & Content Provenance",
+      "asi_impact": "High"
+    },
+    {
+      "id": "dom_davinci_frontiers",
+      "name": "Da Vinci Uncharted Frontiers: Fluidic, Stellar, Vacuum & Bio-Machines",
+      "asi_impact": "ASI design loops bypass human assembly paradigms, automating continuous fluidic topology, magnetic vortex resonance, and metamaterial Casimir profiles."
+    },
+    {
+      "id": "dom_synthetic_biology",
+      "name": "Synthetic Biology, Precision Fermentation & Closed-Loop Biospheres",
+      "asi_impact": "Superintelligence designs non-natural multi-enzyme catalytic cascades with sub-angstrom transition-state stabilization; solves all-atom whole-cell stochastic dynamics; bridges pure cognitive compute with physical molecular manufacturing."
+    },
+    {
+      "id": "dom_semiconductor_foundry_economics_highna",
+      "name": "Semiconductor Foundry Economics, High-NA EUV & Advanced Packaging",
+      "asi_impact": "Dictates the physical scaling ceiling, energy efficiency, and CapEx boundaries of frontier AI superclusters."
+    },
+    {
+      "id": "dom_sovereign_compute_energy",
+      "name": "Sovereign Compute, Optical Fabrics & Hyperscaler Energy Infrastructure",
+      "asi_impact": "ASI hardware bootstrapping requires multi-gigawatt sovereign clusters with optical memory fabrics; algorithmic breakthroughs in test-time reasoning cannot materialize without solving physical packaging yields and 24/7 firm baseload thermodynamics."
+    },
+    {
+      "id": "dom_commercial_space_industrialization",
+      "name": "Commercial Space Industrialization, Orbital Refueling & Off-World Metallurgy",
+      "asi_impact": "Provides physical superintelligence with mass-unconstrained compute fabrics, off-world energy harvesting (space-based solar and asteroid metallurgy), and multi-planetary existential redundancy."
+    },
+    {
+      "id": "dom_embodied_physical_ai",
+      "name": "Embodied Physical AI & Industrial Humanoid Scale",
+      "asi_impact": "Foundational physical bridge: connects digital superintelligence to physical manipulation of matter, tool creation, and datacenter hardware maintenance."
+    },
+    {
+      "id": "dom_kinetic_swarms_c_uas",
+      "name": "Autonomous Kinetic Swarms, C-UAS & Sovereign Defense Compute",
+      "asi_impact": "Critical \u2014 the physical enforcement layer of sovereign AI systems; who controls autonomous kinetic mass dictates physical containment and sovereignty."
+    },
+    {
+      "id": "dom_post_quantum_zkvm",
+      "name": "Post-Quantum Cryptography & zkVM Hardware Acceleration",
+      "asi_impact": "Essential cryptographic foundation \u2014 provides quantum-proof integrity and mathematically verifiable zero-knowledge execution rails for autonomous superintelligent agent swarms."
+    },
+    {
+      "id": "dom_bci_neural_synthetics",
+      "name": "Brain-Computer Interfaces & Bio-Neural Synthetics",
+      "asi_impact": "Bypasses human-machine motor-auditory latency bottlenecks (50-150 ms) down to sub-5ms synaptic integration times, transforming human cognition into a direct node of the AGI/ASI compute fabric."
+    },
+    {
+      "id": "dom_precision_food_biomanufacturing",
+      "name": "Cellular Agriculture, Precision Food Systems & Biomanufacturing",
+      "asi_impact": "High \u2014 AI-accelerated metabolic pathway optimization, generative de novo enzyme design, and autonomous real-time CFD bioprocess control compress biomanufacturing scale-up cycles by 10x."
+    },
+    {
+      "id": "dom_frontier_ai_reasoning",
+      "name": "Frontier AI, Reasoning Models & Inference Scaling",
+      "asi_impact": "Decouples intelligence scaling from fossil fuel gigawatt grids via test-time search and verifiable theorem-proving rollouts, accelerating scientific hypothesis elimination by 10,000x."
+    },
+    {
+      "id": "dom_ambient_crypto_hardware",
+      "name": "Ambient Sensor Meshes, Cryptographic Hardware & Sovereign Edge AI Agents",
+      "asi_impact": "ASI design loops synthesize end-to-end custom ultra-low-power silicon, co-designing analog in-memory compute arrays and formal ZK circuits directly from high-level agent specifications."
+    },
+    {
+      "id": "dom_deep_earth_megaprojects",
+      "name": "Deep Earth Megaprojects & Supercritical Geothermal",
+      "asi_impact": "Foundational \u2014 supplies non-intermittent, gigawatt-scale, zero-surface-footprint baseload thermal energy and critical battery/robotics metals for supercomputing clusters and embodied agent fleets."
+    },
+    {
+      "id": "dom_autonomous_financial_rails",
+      "name": "Autonomous Financial Rails, M2M Settlements & Post-Labor Capital",
+      "asi_impact": "Foundational \u2014 provides the sovereign financial, legal, and transactional substrate enabling superintelligent multi-agent swarms to autonomously procure energy, compute, and physical robotics without human intermediation."
+    },
+    {
+      "id": "dom_autonomous_ai_scientists_software_swarms",
+      "name": "Autonomous AI Scientists, Recursive Self-Improvement & Multi-Agent Software Swarms",
+      "asi_impact": "Foundational \u2014 acts as the recursive self-improvement (RSI) engine for artificial superintelligence across both software code and physical experimental discovery."
+    },
+    {
+      "id": "dom_exotic_physics_quantum",
+      "name": "Exotic Physics, Room-Temperature Metamaterials & Fault-Tolerant Quantum Systems",
+      "asi_impact": "ASI hardware co-design utilizes non-Hermitian topological photonics and qLDPC neutral-atom lattices to compress simulation and inference energy per FLOP by 10,000x."
+    },
+    {
+      "id": "dom_dyson_swarms_asteroid_mass_drivers",
+      "name": "Extraterrestrial Dyson Swarm Precursors, Photonic Solar Sails & Asteroid Mass Drivers",
+      "asi_impact": "Decouples superintelligence compute fabrics from planetary thermal and grid boundaries by transitioning to 2.7 K vacuum radiative heat sinks, harvesting multi-gigawatt solar flux in inner heliocentric orbits, and leveraging self-replicating asteroid mass-driver logistics."
+    },
+    {
+      "id": "dom_cirl_mathematical_asi_alignment",
+      "name": "Cooperative Inverse Reinforcement Learning & Mathematical ASI Alignment",
+      "asi_impact": "Foundational survival layer \u2014 converts empirical reward guessing into formal, provable, game-theoretic and control-theoretic safety invariants that preserve human autonomy across recursive self-improvement."
+    },
+    {
+      "id": "dom_proof_of_humanity_zk_cpow",
+      "name": "Cryptographic Proof-of-Humanity & ZK-CPoW",
+      "asi_impact": "Essential human civilizational anchor: guarantees biological human operators retain statutory ownership, constitutional authority, and treasury control over superintelligent autonomous agent swarms."
+    },
+    {
+      "id": "dom_liquid_metal_mhd_thermal",
+      "name": "Closed-Loop Liquid-Metal Thermal Architecture, MHD Pumps & Extreme Compute Packaging",
+      "asi_impact": "Foundational \u2014 eliminates the thermal dissipation ceiling (>1000 W/cm\u00b2) and mechanical pump failure modes, enabling 100x compute density scaling on Earth and megawatt-scale orbital AI clusters in space."
+    },
+    {
+      "id": "dom_gsgfet_neural_nanomeshes",
+      "name": "High-Density gSGFET Neural Nanomeshes & 1 Mbps+ Bidirectional BCIs",
+      "asi_impact": "Collapses human-to-machine communication latency from peripheral motor limits (~50 bps, 150 ms) down to sub-3.5 ms direct synaptic vector projection at megabit-per-second rates, creating the bio-cybernetic bridge to ASI."
+    },
+    {
+      "id": "dom_software_hardware_capital_bridge",
+      "name": "Autonomous Software-to-Hardware Capital Bridge, Agentic Micro-SaaS & Physical Deep Tech Incubators",
+      "asi_impact": "Foundational \u2014 provides the sovereign financial, legal, and thermodynamic bridge enabling individual high-agency operators to finance and control physical superintelligent infrastructure without corporate dilution."
+    },
+    {
+      "id": "dom_ultron_2_production_architecture",
+      "name": "Ultron 2.0 Autonomous AI Scientist & Dialectic Engine",
+      "asi_impact": "Foundational \u2014 bridges cognitive intelligence with physical reality through unhackable formal verification kernels and zero-rot memory."
+    },
+    {
+      "id": "dom_subsea_oceanic_compute",
+      "name": "Subsea Data Centers, Cryogenic Oceanic Megastructures & Sovereign Compute",
+      "asi_impact": "Foundational \u2014 breaks the terrestrial energy and water wall, providing a zero-water, 1.05 PUE, 8x hardware reliability environment for multi-megawatt AI clusters with extraterritorial sovereign jurisdiction."
+    },
+    {
+      "id": "dom_qec_fault_tolerant_quantum",
+      "name": "Fault-Tolerant Quantum Error Correction & Scalable Logical Qubit Architectures",
+      "asi_impact": "Crucial physical acceleration layer: solves the exponentially hard many-body quantum electronic structure problems that bottleneck ASI-driven materials synthesis, room-temperature superconductors, and energy storage."
+    },
+    {
+      "id": "dom_hts_compact_fusion",
+      "name": "High-Temperature Superconducting (HTS) Magnets (REBCO) & Compact Commercial Fusion Tokamaks / Stellarators",
+      "asi_impact": "Foundational \u2014 breaks the terrestrial Energy Wall by providing gigawatt-scale, zero-carbon, non-intermittent, decentralized baseload power directly adjacent to sovereign AI compute enclaves, bypassing multi-year public grid interconnect queues."
+    },
+    {
+      "id": "dom_neuromorphic_analog_compute",
+      "name": "Neuromorphic In-Memory & Analog Compute (Memristors, Charge-Domain & Optical Units)",
+      "asi_impact": "Bypasses the multi-gigawatt datacenter energy wall and the von Neumann memory wall, enabling distributed autonomous ASI edge swarms and micro-robotics operating at biological power levels (<20W per agent)."
+    },
+    {
+      "id": "dom_molecular_mechanosynthesis_apm",
+      "name": "Molecular Mechanosynthesis, Atomically Precise Manufacturing & Diamondoid Nanotechnology",
+      "asi_impact": "Bypasses the multi-billion-dollar semiconductor gigafab asymptote by enabling bottom-up, atomically flawless computing substrates, single-atom quantum processors, and pure diamondoid thermal heat spreaders directly from desktop mechanosynthetic chambers."
+    },
+    {
+      "id": "dom_synthetic_minimal_cells_epigenetics",
+      "name": "Synthetic Minimal Cells, Artificial Organelles & Epigenetic Editing",
+      "asi_impact": "Bridges superintelligent algorithmic cognitive design directly with physical carbon biology, enabling AI scientists to program cells as deterministic, unhackable chemical computers."
+    },
+    {
+      "id": "dom_supercritical_egs_smr_campuses",
+      "name": "Ultra-Deep Supercritical EGS & Micro-SMR Dedicated 5 GW Compute Enclaves",
+      "asi_impact": "Foundational \u2014 supplies non-intermittent, gigawatt-scale, zero-surface-footprint baseload thermal and electric energy, completely removing the energy wall for multi-gigawatt sovereign AI superclusters."
+    },
+    {
+      "id": "dom_hypersonic_propulsion_logistics",
+      "name": "Atmospheric Hypersonic Propulsion, Scramjets & Suborbital Point-to-Point Logistics Swarms",
+      "asi_impact": "Compresses physical hardware replication latency from weeks to sub-45-minute point-to-point drops worldwide, insulating sovereign AI clusters and orbital launch sites from geographic and geopolitical chokepoints."
+    }
+  ],
+  "domain_company_counts": {},
+  "domain_tech_counts": {},
+  "domain_prediction_counts": {},
+  "domain_resource_counts": {},
+  "physics_constraints_summary": [],
+  "scenarios_by_world": {},
+  "top_predictions": []
+}
